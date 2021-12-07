@@ -1,1 +1,8 @@
-Welcome to the booksombuddies-flask wiki!
+# API design
+
+(for example)
+
+## Posts
+
+* `GET /posts/<id>`
+* `GET /posts/<id>/comments`
