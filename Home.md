@@ -4,5 +4,10 @@
 
 ## Posts
 
-* `GET /posts/<id>`
-* `GET /posts/<id>/comments`
+### `GET /posts/<id>`
+
+Get the details for a given forum post.
+
+### `GET /posts/<id>/comments`
+
+Get the comments belonging to a forum post.
