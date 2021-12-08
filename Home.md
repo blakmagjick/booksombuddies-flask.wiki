@@ -10,6 +10,10 @@ Get the details for a given forum post.
 
 ## Comments
 
+### `GET /posts/comments/`
+
+Get all the comments. Only used for frontend initial fetch.
+
 ### `GET /posts/comments/<postid>`
 
 Get the comments belonging to a forum post.
