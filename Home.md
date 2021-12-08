@@ -8,14 +8,14 @@
 
 Get the details for a given forum post.
 
-### `GET /posts/<id>/comments`
+### `GET /posts/comments/<postid>`
 
 Get the comments belonging to a forum post.
 
-### `POST /posts/<id>/comments`
+### `POST /posts/comments/<postid>`
 
 Post a comment to a given forum post.
 
-### `PUT /posts/<id>/comments/<comment_id>`
+### `PUT /posts/comments/<commentid>`
 
 Edit a given comment on a specific post.
